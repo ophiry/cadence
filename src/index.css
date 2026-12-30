@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #090b0e;
+  --bg-surface: #11151b;
+  --bg-elevated: #171c24;
+  --bg-subtle: #1c222d;
+  --bg-hover: #212834;
+  --border-subtle: #1f2632;
+  --border-strong: #2d3646;
+  --text-primary: #f3f5f8;
+  --text-secondary: #9ba6b8;
+  --text-muted: #647084;
+  --accent-primary: #3b82f6;
+  --accent-primary-hover: #2563eb;
+  --accent-live: #10b981;
+  --accent-rest: #f59e0b;
+  --accent-danger: #ef4444;
+  --accent-dropset: #8b5cf6;
+  --shadow-floating: 0 12px 36px rgba(0, 0, 0, 0.55);
+}
+
+html.light {
+  --bg-canvas: #f5f7fa;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f8fafc;
+  --bg-subtle: #eef2f6;
+  --bg-hover: #e5ebf3;
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent-primary: #2563eb;
+  --accent-primary-hover: #1d4ed8;
+  --accent-live: #059669;
+  --accent-rest: #d97706;
+  --accent-danger: #dc2626;
+  --accent-dropset: #7c3aed;
+  --shadow-floating: 0 12px 32px rgba(15, 23, 42, 0.12);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  min-height: 100dvh;
+  overscroll-behavior-y: none;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Remove number input spinners for crisp gym numeric entry */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+/* Subtle live pulse for active set indicator */
+@keyframes pulse-live {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.92);
+  }
+}
+
+.animate-live-dot {
+  animation: pulse-live 1.4s ease-in-out infinite;
+}
+
+/* Safe area helpers for installed PWA on iOS/Android */
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: max(0.5rem, env(safe-area-inset-top));
+}
+
+/* Crisp custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}
