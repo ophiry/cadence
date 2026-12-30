@@ -70,5 +70,8 @@ See [docs/OAUTH_SETUP.md](docs/OAUTH_SETUP.md) and [docs/ARCHITECTURE.md](docs/A
 
 ## Privacy & Security
 
+See [PRIVACY.md](PRIVACY.md) for the full data-handling summary.
+
+- **Client-Side Only Storage:** Workout data, drafts, and analytics live exclusively in your browser (`IndexedDB` / `localStorage`) and your Hevy account (`api.hevyapp.com`).
 - **No Secrets in Repository:** OAuth `client_secret` is stored exclusively as an encrypted Cloudflare Worker Secret (`secret_text`) and never leaves the edge runtime.
-- **No External Database:** Workout data lives in your browser's IndexedDB and your Hevy account (`api.hevyapp.com`). Only minimal anonymous operational counts (login, workout saved/discarded — no personal or exercise data) are logged to Cloudflare Observability.
+- **No External Database or AI Sharing:** Zero backend database, zero third-party tracking SDKs, and zero data sent to AI/LLM services. Only minimal anonymous operational counts (login, workout saved/discarded — no personal or exercise data) are logged to Cloudflare Observability.
