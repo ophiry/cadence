@@ -8,7 +8,9 @@ Cadence is a clean, installable Progressive Web App (PWA) for executing your Hev
 
 ---
 
-## Screenshots
+## Demo Video & Screenshots
+
+**[Watch 16-Second Vertical Demo (MP4)](screenshots/cadence-demo.mp4)** — Routines → Focus Mode live set start/stop → Rest HUD → 1-tap Detailed Plan view → Performance Insights.
 
 | Focus Mode (Zero-Scroll HUD) | Detailed Plan & Live Set Timing | Performance Insights |
 | :---: | :---: | :---: |
